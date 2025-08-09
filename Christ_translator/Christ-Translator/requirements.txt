@@ -1,0 +1,32 @@
+# Christ-Translator Dependencies
+# Audio processing and transcription
+pydub==0.25.1
+whisper==1.1.10
+vosk==0.3.45
+
+# Translation
+googletrans==4.0.0rc1
+
+# Text processing and summarization
+sumy==0.11.0
+spacy==3.8.7
+nltk==3.9.1
+
+# Language support
+pycountry==24.6.1
+
+# HTTP requests (for translation)
+httpx==0.13.3
+requests==2.32.4
+
+# Text processing utilities
+regex==2025.7.34
+chardet==3.0.4
+
+# Web framework
+Flask==3.0.0
+
+# Development and testing (optional)
+# pytest==7.4.0
+# black==23.3.0
+# flake8==6.0.0
